@@ -18,7 +18,7 @@ jobs:
   generate:
     # Skip runs started by the bot's own push, and runs started from any branch
     # other than main (they would push that branch's commits onto main).
-    if: github.actor != 'dagade-abhi-merge-bot-test[bot]' && github.ref == 'refs/heads/main'
+    if: github.actor != 'dagade-abhi-merge-new-bot-test[bot]' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - name: Get app token
